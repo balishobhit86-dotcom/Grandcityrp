@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+:root{
+  --bg:#070710; --accent:#00e6ff; --accent2:#8a2be2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:linear-gradient(180deg,#05060a,#0b1020);color:#fff;font-family:'Orbitron',sans-serif}
+.hero{height:55vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px}
+.logo{font-size:26px;letter-spacing:2px;color:var(--accent);margin-bottom:8px}
+.tag{color:#9aa0b2;margin-bottom:14px;font-size:14px}
+.play-btn{padding:12px 24px;border-radius:12px;border:none;font-size:16px;cursor:pointer;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#000;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+.screenshots{padding:14px}
+.screenshots h2{font-size:16px;margin-bottom:8px;color:#cbd5e1}
+.carousel img{width:100%;max-width:420px;border-radius:10px;display:block;margin:8px auto}
+.footer{padding:10px;text-align:center;font-size:13px;color:#8b94a6}
